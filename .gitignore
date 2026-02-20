@@ -1,0 +1,14 @@
+#backend.tf
+.backend
+# Local .terraform directory
+.terraform/
+# Local .terraform.lock.hcl file
+.terraform.lock.hcl
+# Crash log files
+crash.log
+# Exclude .tfvars files which are likely to contain sensitive data such as API keys and passwords
+*.tfvars 
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
